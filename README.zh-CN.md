@@ -5,6 +5,8 @@
 面向 Windows、macOS 和 Linux 的 NVIDIA Broadcast 独立移植项目，提供麦克风与扬声器降噪、房间回声消除及音频文件处理。
 不包含视频或虚拟声卡驱动。macOS 和 Linux 的真实音频硬件验证仍在进行中。
 
+Apple Silicon 用户可从源码试用[实验性麦克风菜单栏工具](examples/macos_mic/README.md)，搭配 BlackHole 2ch，支持 NumPy、Metal 和 Core ML。
+
 ## 安装
 
 **Windows 便携版**：[下载 ZIP](https://github.com/divingclone/openBroadcast/releases/latest/download/OpenBroadcast-windows-x64.zip)，解压后运行 `OpenBroadcast.exe`，保留整个目录。无需安装 Python、NVIDIA Broadcast 或 CUDA。

@@ -5,6 +5,8 @@ English | [简体中文](https://github.com/divingclone/openBroadcast/blob/main/
 An independent port of NVIDIA Broadcast for Windows, macOS and Linux, providing microphone and speaker noise reduction, room echo removal, and audio file processing.
 Video and virtual audio drivers are not included. macOS and Linux audio hardware validation is still in progress.
 
+Apple Silicon users can try the [experimental microphone menu](examples/macos_mic/README.md) with BlackHole 2ch, NumPy, Metal or Core ML.
+
 ## Installation
 
 **Windows portable build**: [Download the ZIP](https://github.com/divingclone/openBroadcast/releases/latest/download/OpenBroadcast-windows-x64.zip), extract it and run `OpenBroadcast.exe`. Keep the entire folder together. Python, NVIDIA Broadcast and CUDA are not required.
